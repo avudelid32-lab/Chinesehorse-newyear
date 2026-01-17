@@ -1,0 +1,7 @@
+{
+  "name": "2026马年红包封面创意设计平台",
+  "description": "一个专注于2026马年红包封面的创意设计工具，支持提示词生成、图片倒推提示词及创意延展。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
